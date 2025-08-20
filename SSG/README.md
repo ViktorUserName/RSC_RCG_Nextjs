@@ -1,0 +1,3 @@
+- npm init
+- npm i react@19 react-dom@19
+- https://mdxjs.com/ - посмотреть
